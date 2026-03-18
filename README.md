@@ -1,20 +1,34 @@
-<div align="center">
-<img width="1200" height="475" alt="GHBanner" src="https://github.com/user-attachments/assets/0aa67016-6eaf-458a-adb2-6e31a0763ed6" />
-</div>
+# Lumina Skin - Skincare Website
 
-# Run and deploy your AI Studio app
+A premium skincare destination featuring AI-powered skin consultations and organic products.
 
-This contains everything you need to run your app locally.
+## Deployment on Vercel
 
-View your app in AI Studio: https://ai.studio/apps/51be624f-5464-4d8e-8218-a4e9358c30d3
+This project is built with **React + Vite + Tailwind CSS** and is ready for deployment on [Vercel](https://vercel.com).
 
-## Run Locally
+### Steps to Deploy:
 
-**Prerequisites:**  Node.js
+1.  **Push your code to GitHub/GitLab/Bitbucket.**
+2.  **Import your repository into Vercel.**
+3.  **Configure Environment Variables:**
+    In the Vercel project settings, add the following environment variable:
+    *   `GEMINI_API_KEY`: Your Google AI Studio API key.
+4.  **Build Settings:**
+    Vercel should automatically detect the settings:
+    *   **Framework Preset:** Vite
+    *   **Build Command:** `npm run build`
+    *   **Output Directory:** `dist`
+5.  **Deploy!**
 
+### Local Development:
 
-1. Install dependencies:
-   `npm install`
-2. Set the `GEMINI_API_KEY` in [.env.local](.env.local) to your Gemini API key
-3. Run the app:
-   `npm run dev`
+```bash
+npm install
+npm run dev
+```
+
+### Features:
+*   **AI Skin Consultant**: Personalized skincare advice using Gemini.
+*   **Product Catalog**: Curated organic skincare products.
+*   **Shopping Cart**: Real-time cart management.
+*   **Responsive UI**: Optimized for all devices.
